@@ -1,0 +1,176 @@
+{
+  "BBVA": {
+    "tarjeta_credito": {
+      "container": ".product-card, .tarjeta-item",
+      "nombre": "h3.product-title, .tarjeta-nombre",
+      "descripcion": ".product-description, .tarjeta-descripcion",
+      "tasa": ".tasa-interes, [data-field='tasa']",
+      "anualidad": ".anualidad, [data-field='anualidad']",
+      "cat": ".cat, [data-field='cat']",
+      "beneficios": ".beneficios li, .ventajas li",
+      "url": "a.product-link, .ver-mas"
+    },
+    "cuenta_ahorro": {
+      "container": ".account-card, .cuenta-item",
+      "nombre": "h3.account-title, .cuenta-nombre",
+      "descripcion": ".account-description",
+      "tasa": ".tasa-interes, [data-field='rendimiento']",
+      "gat": ".gat, [data-field='gat']",
+      "saldo_minimo": ".saldo-minimo",
+      "comisiones": ".comisiones"
+    },
+    "credito_hipotecario": {
+      "container": ".mortgage-card, .hipotecario-item",
+      "nombre": "h3.mortgage-title",
+      "tasa": ".tasa-interes",
+      "cat": ".cat",
+      "plazo": ".plazo",
+      "monto": ".monto"
+    },
+    "inversion": {
+      "container": ".investment-card, .inversion-item",
+      "nombre": "h3.investment-title",
+      "rendimiento": ".rendimiento, .tasa",
+      "plazo": ".plazo",
+      "monto_minimo": ".inversion-minima"
+    }
+  },
+  "Santander": {
+    "tarjeta_credito": {
+      "container": ".card-product, .tarjeta",
+      "nombre": "h2.title, h3.card-name",
+      "descripcion": ".description, .card-desc",
+      "tasa": ".interest-rate, .tasa",
+      "anualidad": ".annual-fee, .cuota-anual",
+      "cat": ".cat-value",
+      "beneficios": ".benefits-list li, .beneficios li"
+    },
+    "cuenta_ahorro": {
+      "container": ".savings-account, .cuenta",
+      "nombre": "h2.account-name",
+      "tasa": ".rate, .rendimiento",
+      "gat": ".gat-value",
+      "comisiones": ".fees, .comisiones"
+    },
+    "credito_hipotecario": {
+      "container": ".mortgage-product",
+      "nombre": "h2.product-name",
+      "tasa": ".mortgage-rate",
+      "cat": ".cat",
+      "enganche": ".down-payment"
+    },
+    "inversion": {
+      "container": ".investment-product",
+      "nombre": "h2.investment-name",
+      "rendimiento": ".returns, .rendimiento",
+      "plazo": ".term, .plazo"
+    }
+  },
+  "Banamex": {
+    "tarjeta_credito": {
+      "container": ".producto, .card-item",
+      "nombre": ".nombre-tarjeta, h3",
+      "descripcion": ".descripcion",
+      "tasa": ".tasa-anual",
+      "anualidad": ".costo-anual",
+      "cat": ".cat-promedio"
+    },
+    "cuenta_ahorro": {
+      "container": ".cuenta-producto",
+      "nombre": ".nombre-cuenta",
+      "tasa": ".rendimiento",
+      "gat": ".gat"
+    },
+    "credito_hipotecario": {
+      "container": ".credito-item",
+      "nombre": ".nombre-credito",
+      "tasa": ".tasa",
+      "cat": ".cat"
+    },
+    "inversion": {
+      "container": ".inversion-producto",
+      "nombre": ".nombre-inversion",
+      "rendimiento": ".rendimiento-anual"
+    }
+  },
+  "Banorte": {
+    "tarjeta_credito": {
+      "container": ".card-container, .producto-tarjeta",
+      "nombre": "h3.card-title, .titulo-tarjeta",
+      "descripcion": ".card-description",
+      "tasa": ".tasa-interes-anual",
+      "anualidad": ".cuota-anual",
+      "cat": ".cat"
+    },
+    "cuenta_ahorro": {
+      "container": ".account-box",
+      "nombre": "h3.account-title",
+      "tasa": ".interest-rate",
+      "gat": ".gat-value"
+    },
+    "credito_hipotecario": {
+      "container": ".mortgage-box",
+      "nombre": "h3.mortgage-title",
+      "tasa": ".interest-rate"
+    },
+    "inversion": {
+      "container": ".investment-box",
+      "nombre": "h3.investment-title",
+      "rendimiento": ".yield-rate"
+    }
+  },
+  "HSBC": {
+    "tarjeta_credito": {
+      "container": ".card-wrapper, .cc-product",
+      "nombre": "h2.product-heading, h3.card-heading",
+      "descripcion": ".product-details",
+      "tasa": ".apr, .interest-rate",
+      "anualidad": ".annual-fee",
+      "beneficios": ".benefits li"
+    },
+    "cuenta_ahorro": {
+      "container": ".account-wrapper",
+      "nombre": "h2.account-heading",
+      "tasa": ".interest-rate",
+      "gat": ".gat"
+    },
+    "credito_hipotecario": {
+      "container": ".mortgage-wrapper",
+      "nombre": "h2.mortgage-heading",
+      "tasa": ".mortgage-rate"
+    },
+    "inversion": {
+      "container": ".investment-wrapper",
+      "nombre": "h2.investment-heading",
+      "rendimiento": ".return-rate"
+    }
+  },
+  "generic": {
+    "tarjeta_credito": {
+      "container": "[class*='tarjeta'], [class*='card'], [class*='producto'], .product-item",
+      "nombre": "h1, h2, h3, [class*='titulo'], [class*='nombre'], [class*='title'], [class*='name']",
+      "descripcion": "[class*='descripcion'], [class*='description'], p",
+      "tasa": "[class*='tasa'], [class*='interes'], [class*='rate'], [class*='interest']",
+      "anualidad": "[class*='anualidad'], [class*='anual'], [class*='annual']",
+      "cat": "[class*='cat']",
+      "beneficios": "[class*='beneficio'] li, [class*='ventaja'] li, [class*='benefit'] li"
+    },
+    "cuenta_ahorro": {
+      "container": "[class*='cuenta'], [class*='ahorro'], [class*='account'], [class*='saving']",
+      "nombre": "h1, h2, h3",
+      "tasa": "[class*='tasa'], [class*='rendimiento'], [class*='rate']",
+      "gat": "[class*='gat']"
+    },
+    "credito_hipotecario": {
+      "container": "[class*='hipoteca'], [class*='credito'], [class*='mortgage'], [class*='loan']",
+      "nombre": "h1, h2, h3",
+      "tasa": "[class*='tasa'], [class*='rate']",
+      "cat": "[class*='cat']"
+    },
+    "inversion": {
+      "container": "[class*='inversion'], [class*='investment']",
+      "nombre": "h1, h2, h3",
+      "rendimiento": "[class*='rendimiento'], [class*='return'], [class*='yield']"
+    }
+  }
+}

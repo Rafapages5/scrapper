@@ -1,0 +1,92 @@
+{
+  "BBVA": {
+    "base_url": "https://www.bbva.mx",
+    "productos": {
+      "tarjeta_credito": "https://www.bbva.mx/personas/productos/tarjetas-de-credito.html",
+      "cuenta_ahorro": "https://www.bbva.mx/personas/productos/cuentas.html",
+      "credito_hipotecario": "https://www.bbva.mx/personas/productos/creditos/hipotecario.html",
+      "inversion": "https://www.bbva.mx/personas/productos/inversion.html"
+    }
+  },
+  "Santander": {
+    "base_url": "https://www.santander.com.mx",
+    "productos": {
+      "tarjeta_credito": "https://www.santander.com.mx/personas/tarjetas-de-credito.html",
+      "cuenta_ahorro": "https://www.santander.com.mx/personas/cuentas-de-ahorro.html",
+      "credito_hipotecario": "https://www.santander.com.mx/personas/credito-hipotecario.html",
+      "inversion": "https://www.santander.com.mx/personas/inversiones.html"
+    }
+  },
+  "Banamex": {
+    "base_url": "https://www.banamex.com",
+    "productos": {
+      "tarjeta_credito": "https://www.banamex.com/es/personas/tarjetas-credito.html",
+      "cuenta_ahorro": "https://www.banamex.com/es/personas/cuentas-ahorro.html",
+      "credito_hipotecario": "https://www.banamex.com/es/personas/creditos/hipotecario.html",
+      "inversion": "https://www.banamex.com/es/personas/inversiones.html"
+    }
+  },
+  "Banorte": {
+    "base_url": "https://www.banorte.com",
+    "productos": {
+      "tarjeta_credito": "https://www.banorte.com/wps/portal/banorte/Home/tarjetas-de-credito",
+      "cuenta_ahorro": "https://www.banorte.com/wps/portal/banorte/Home/cuentas",
+      "credito_hipotecario": "https://www.banorte.com/wps/portal/banorte/Home/creditos/hipotecario",
+      "inversion": "https://www.banorte.com/wps/portal/banorte/Home/inversiones"
+    }
+  },
+  "HSBC": {
+    "base_url": "https://www.hsbc.com.mx",
+    "productos": {
+      "tarjeta_credito": "https://www.hsbc.com.mx/tarjetas-de-credito/",
+      "cuenta_ahorro": "https://www.hsbc.com.mx/cuentas/",
+      "credito_hipotecario": "https://www.hsbc.com.mx/creditos/hipotecario/",
+      "inversion": "https://www.hsbc.com.mx/inversiones/"
+    }
+  },
+  "Scotiabank": {
+    "base_url": "https://www.scotiabank.com.mx",
+    "productos": {
+      "tarjeta_credito": "https://www.scotiabank.com.mx/tarjetas-de-credito.aspx",
+      "cuenta_ahorro": "https://www.scotiabank.com.mx/cuentas-de-ahorro.aspx",
+      "credito_hipotecario": "https://www.scotiabank.com.mx/credito-hipotecario.aspx",
+      "inversion": "https://www.scotiabank.com.mx/inversiones.aspx"
+    }
+  },
+  "Inbursa": {
+    "base_url": "https://www.inbursa.com",
+    "productos": {
+      "tarjeta_credito": "https://www.inbursa.com/Portal/Productos/tarjetas-credito.htm",
+      "cuenta_ahorro": "https://www.inbursa.com/Portal/Productos/cuentas.htm",
+      "credito_hipotecario": "https://www.inbursa.com/Portal/Productos/credito-hipotecario.htm",
+      "inversion": "https://www.inbursa.com/Portal/Productos/inversiones.htm"
+    }
+  },
+  "BancoAzteca": {
+    "base_url": "https://www.bancoazteca.com.mx",
+    "productos": {
+      "tarjeta_credito": "https://www.bancoazteca.com.mx/credito/tarjetas.html",
+      "cuenta_ahorro": "https://www.bancoazteca.com.mx/ahorro/cuentas.html",
+      "credito_hipotecario": "https://www.bancoazteca.com.mx/credito/hipotecario.html",
+      "inversion": "https://www.bancoazteca.com.mx/inversion/inversiones.html"
+    }
+  },
+  "BanBajio": {
+    "base_url": "https://www.bb.com.mx",
+    "productos": {
+      "tarjeta_credito": "https://www.bb.com.mx/personas/tarjetas",
+      "cuenta_ahorro": "https://www.bb.com.mx/personas/cuentas",
+      "credito_hipotecario": "https://www.bb.com.mx/personas/creditos/hipotecario",
+      "inversion": "https://www.bb.com.mx/personas/inversiones"
+    }
+  },
+  "Banregio": {
+    "base_url": "https://www.banregio.com",
+    "productos": {
+      "tarjeta_credito": "https://www.banregio.com/personas/tarjetas-de-credito",
+      "cuenta_ahorro": "https://www.banregio.com/personas/cuentas",
+      "credito_hipotecario": "https://www.banregio.com/personas/credito-hipotecario",
+      "inversion": "https://www.banregio.com/personas/inversiones"
+    }
+  }
+}

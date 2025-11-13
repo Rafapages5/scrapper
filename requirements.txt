@@ -1,0 +1,32 @@
+# Web Scraping
+selenium==4.16.0
+webdriver-manager==4.0.1
+beautifulsoup4==4.12.2
+lxml==5.1.0
+requests==2.31.0
+
+# Data Processing
+pandas==2.1.4
+openpyxl==3.1.2
+numpy==1.26.3
+
+# Database
+sqlalchemy==2.0.25
+
+# Configuration
+python-dotenv==1.0.0
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Logging
+colorlog==6.8.2
+
+# PDF Processing (for extracting tables from PDFs)
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+
+# Optional: For async scraping
+# aiohttp==3.9.1
+# asyncio==3.4.3
